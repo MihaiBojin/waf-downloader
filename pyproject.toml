@@ -36,7 +36,7 @@ dependencies = [
     # keep-sorted start
     "more-itertools==11.2.1",
     "psycopg-binary==3.3.9",
-    "psycopg-pool==3.3.3",
+    "psycopg-pool==3.3.4",
     "psycopg==3.3.9",
     "requests==2.34.2",
     # keep-sorted end
